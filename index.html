@@ -61,6 +61,17 @@ h2{font:600 clamp(20px,2.6vw,24px)/1.25 Fraunces,Georgia,serif;letter-spacing:-.
 .past li.on a{font-weight:600}
 .past .d{white-space:nowrap;color:var(--acc);font-weight:600;min-width:7.5em}
 .past .l{color:var(--mute)}
+.past details{border-top:1px solid var(--line)}
+.past summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;min-height:44px}
+.past summary::-webkit-details-marker{display:none}
+.past summary::before{content:"+";font-weight:600;color:var(--acc);width:1em;flex:none}
+.past details[open]>summary::before{content:"−"}
+.past summary .t{flex:1}
+.past summary .c{font-size:14px;color:var(--mute);white-space:nowrap}
+.past .yr>summary{font:600 20px/1.2 Fraunces,Georgia,serif}
+.past .mo{margin-left:1.4em}
+.past .mo>summary{font-weight:600}
+.past .mo ol{margin:0 0 8px 1.4em}
 .viewing{background:#ffe9dd;color:#5a2412;font-size:15px;padding:10px max(5vw,16px);text-align:center}
 .viewing a{color:inherit;font-weight:600}
 @media(max-width:600px){.past li a{grid-template-columns:minmax(0,1fr);gap:2px}}
@@ -90,7 +101,7 @@ h2{font:600 clamp(20px,2.6vw,24px)/1.25 Fraunces,Georgia,serif;letter-spacing:-.
 
 <section class="band past" id="history"><div class="wrap">
   <h3>Past briefs</h3>
-  <ol id="pastList"><li class="bg">Loading…</li></ol>
+  <div id="pastList"><p class="bg">Loading…</p></div>
 </div></section>
 
 <footer class="band"><div class="wrap foot">
@@ -256,14 +267,23 @@ document.getElementById('coastNote').textContent=`Our area is highlighted. Dots 
 draw();
 const v=document.getElementById('viewing');
 if(B.iso&&B.iso!==TODAY.iso){v.innerHTML=`You are reading the brief from ${esc(B.date)}. <a href="#">Back to today</a>`;v.hidden=false;}else{v.hidden=true;}
-document.querySelectorAll('#pastList li').forEach(li=>li.classList.toggle('on',li.dataset.iso===(B.iso||'')));
+document.querySelectorAll('#pastList li').forEach(li=>{const on=li.dataset.iso===(B.iso||'');li.classList.toggle('on',on);if(on){let d=li.closest('details');while(d){d.open=true;d=d.parentElement.closest('details');}}});
 }
 
 let list=[];
 function drawList(){
 const el=document.getElementById('pastList');
-if(!list.length){el.innerHTML='<li class="bg">Past briefs will appear here from tomorrow.</li>';return;}
-el.innerHTML=list.map(e=>`<li data-iso="${esc(e.iso)}"><a href="#${esc(e.iso)}"><span class="d">${esc(e.date.replace(/ \d{4}$/,''))}</span><span class="l">${esc(e.lead)}</span></a></li>`).join('');
+if(!list.length){el.innerHTML='<p class="bg">Past briefs will appear here from tomorrow.</p>';return;}
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const years={};
+list.filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.iso||'')).forEach(e=>{const y=e.iso.slice(0,4),m=e.iso.slice(5,7);((years[y]=years[y]||{})[m]=years[y][m]||[]).push(e);});
+const ys=Object.keys(years).sort().reverse();
+const n=k=>`${k} brief${k===1?'':'s'}`;
+el.innerHTML=ys.map((y,yi)=>{const ms=Object.keys(years[y]).sort().reverse();const tot=ms.reduce((a,m)=>a+years[y][m].length,0);
+return `<details class="yr"${yi===0?' open':''}><summary><span class="t">${y}</span><span class="c">${n(tot)}</span></summary>`+
+ms.map((m,mi)=>{const es=years[y][m].slice().sort((a,b)=>b.iso.localeCompare(a.iso));
+return `<details class="mo"${yi===0&&mi===0?' open':''}><summary><span class="t">${months[+m-1]}</span><span class="c">${n(es.length)}</span></summary><ol>`+
+es.map(e=>`<li data-iso="${esc(e.iso)}"><a href="#${esc(e.iso)}"><span class="d">${esc(String(e.date||e.iso).replace(/ \d{4}$/,''))}</span><span class="l">${esc(e.lead||'')}</span></a></li>`).join('')+'</ol></details>';}).join('')+'</details>';}).join('');
 }
 async function route(){
 const h=location.hash.slice(1);
