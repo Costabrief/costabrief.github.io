@@ -53,11 +53,23 @@ h2{font:600 clamp(20px,2.6vw,24px)/1.25 Fraunces,Georgia,serif;letter-spacing:-.
 .next li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:14px}
 .next .d{font-weight:600;white-space:nowrap;color:var(--acc);min-width:6.5em}
 .foot{font-size:13px;color:var(--mute)}
+.past{border-top:1px solid var(--line)}
+.past h3{font:600 22px/1.2 Fraunces,Georgia,serif;margin:0 0 12px}
+.past ol{margin:0;padding:0;list-style:none;display:grid;gap:2px}
+.past li a{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.past li a:hover .l{text-decoration:underline}
+.past li.on a{font-weight:600}
+.past .d{white-space:nowrap;color:var(--acc);font-weight:600;min-width:7.5em}
+.past .l{color:var(--mute)}
+.viewing{background:#ffe9dd;color:#5a2412;font-size:15px;padding:10px max(5vw,16px);text-align:center}
+.viewing a{color:inherit;font-weight:600}
+@media(max-width:600px){.past li a{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:4px}.num{font-size:22px}.next li{grid-template-columns:minmax(0,1fr);gap:0}}
 </style>
 
 </head>
 <body>
+<div class="viewing" id="viewing" hidden></div>
 <header class="band top"><div class="wrap">
   <p class="kick" id="date"></p>
   <h1>Costa del Sol real estate brief</h1>
@@ -76,43 +88,156 @@ h2{font:600 clamp(20px,2.6vw,24px)/1.25 Fraunces,Georgia,serif;letter-spacing:-.
   <ul id="next"></ul>
 </div></section>
 
+<section class="band past" id="history"><div class="wrap">
+  <h3>Past briefs</h3>
+  <ol id="pastList"><li class="bg">Loading…</li></ol>
+</div></section>
+
 <footer class="band"><div class="wrap foot">
   <p>News from the last 24 hours affecting new-development sales to local and foreign buyers in Torremolinos, Benalmádena, Fuengirola and Mijas. Anything older is marked as background. This is a news summary, not legal or tax advice: check anything that matters for a sale with a lawyer or gestor.</p>
 </div></footer>
 
 <script type="application/json" id="brief">
 {
- "date":"Thursday 3 December 2026",
- "lead":"The Costa del Sol Occidental land-use plan (POT) is in today's BOJA and takes effect tomorrow, 4 December. It covers Fuengirola and Mijas, but not Torremolinos or Benalmádena.",
- "items":[
-  {"title":"POT de la Costa del Sol Occidental published in BOJA, in force 4 December","tag":"Watch","towns":["Fuengirola","Mijas","Marbella","Estepona","Benahavís"],
-   "text":["Decreto 545/2026 of 25 November appears in BOJA no. 234 today. It applies to all of Fuengirola, Mijas, Marbella, Estepona, Casares, Manilva, Ojén, Istán and Benahavís. Its directly applicable rules override existing municipal plans from tomorrow, town councils have four years to bring their plans into line, and a follow-up commission (Comisión de Seguimiento) is created.","The decree text itself does not list the 13 priority growth areas or give housing targets; those sit in the plan's annexes and maps, which are not yet available in readable form. Earlier press coverage (background) named Las Lagunas as a site for supramunicipal facilities and listed new AP-7 accesses at La Cala de Mijas and Las Lagunas, a Cercanías extension from Fuengirola and a free AP-7 for residents. The Cercanías and the toll change both depend on the central government."],
-   "why":"Buyers in La Cala and Las Lagunas can be told the AP-7 accesses are in an officially published plan, which is not the same as funded or scheduled. Before making any claim about a specific plot or development in Fuengirola or Mijas, ask the developer or a planning lawyer whether the POT's direct rules affect it.",
-   "sources":[["BOJA, Decreto 545/2026","https://www.juntadeandalucia.es/boja/2026/234/55.html"],["Full BOJA PDF","https://www.juntadeandalucia.es/boja/2026/234/BOJA26-234-00204-15839-01_00347066.pdf"],["Background: El Español Málaga, 25 Nov","https://www.elespanol.com/malaga/20261125/junta-aprueba-plan-marcara-futuro-costa-sol-occidental-dibuja-cercanias-estepona/1003744471883_0.html"]]},
-  {"title":"After the election, estate agents' federation asks the incoming government for a stable housing policy","tag":"Watch","towns":["Spain"],
-   "text":["The Federación Nacional de Asociaciones Inmobiliarias (FAI) asked the next government and the parties in parliament today to stop treating housing as a political battleground and to give the market a stable roadmap. The PP, led by Alberto Núñez Feijóo, won the 29 November general election; the investiture has not yet taken place.","Background: idealista reported on 1 December that the incoming government's first-100-days agenda includes a new land and housing law, a law against illegal occupation and a reform of the Ley de Propiedad Horizontal, and that a majority in Congress favours repealing the current housing law."],
-   "why":"Buyers will ask whether the proposed restrictions on non-EU buyers are still coming and whether the RDL 29/2026 rules (2% rent-update cap, 10% IVA on short lets) will stay. For now all of these remain in force or under discussion until a new government acts, so avoid predicting the outcome.",
-   "sources":[["idealista/news, 3 Dec","https://www.idealista.com/news/inmobiliario/vivienda/2026/12/03/927091-las-inmobiliarias-piden-al-nuevo-gobierno-que-la-vivienda-deje-de-ser-terreno-de"]]},
-  {"title":"Torremolinos 2027 budget includes first-home help and protected housing","tag":"Mixed","towns":["Torremolinos"],
-   "text":["The draft budget presented on 2 December includes €100,000 to help families buy their first main home, up to €2,000 per family, and the Plan Vivir Torremolinos: 194 protected homes for sale at capped prices, 149 of them on two Grupo Inmobiliario Ferrocarril plots. The council is studying municipal plots for more than 400 affordable rental homes.","The household waste charge (tasa de basura) falls by 12.5% from 1 January. The budget does not mention changes to IBI, plusvalía or ICIO."],
-   "why":"The grant is small and only covers a main home, so it matters to local buyers rather than foreign ones. The protected-housing schemes serve a different buyer from our new developments.",
-   "sources":[["Revista Lugar de Encuentro, 2 Dec","https://revistalugardeencuentro.com/2026/12/02/torremolinos-presenta-los-presupuestos-de-2027-con-menos-presion-fiscal-ingresos-record-y-mejoras-en-la-limpieza-y-el-mantenimiento-de-la-ciudad/"]]},
-  {"title":"Prime market: sales over €1m in Marbella, Benahavís and Estepona total €13.5bn since 2020","tag":"Watch","towns":["Marbella","Benahavís","Estepona"],
-   "text":["A Drumelia Real Estate study using Colegio de Registradores data, with foreign-buyer shares from notarial figures, counts 5,738 sales above €1m since 2020, worth about €13.5bn. Foreign buyers made up 64.1% of these sales in 2025, and recorded prices east of Marbella rose 43.5% between 2022 and 2025.","The firm expects a quiet market until well into 2027 and stronger activity from 2028."],
-   "why":"This covers only the top end of the market, west of our area. Useful context on foreign demand, but not a basis for Fuengirola or Mijas prices.",
-   "sources":[["El Debate, 3 Dec","https://www.eldebate.com/espana/andalucia/malaga/20261203/viviendas-lujo-alza-malaga-mueven-13500-millones-cinco-anos-villas-10-kilos_487600.html"]]}
+ "iso": "2026-12-03",
+ "date": "Thursday 3 December 2026",
+ "lead": "The Costa del Sol Occidental land-use plan (POT) is in today's BOJA and takes effect tomorrow, 4 December. It covers Fuengirola and Mijas, but not Torremolinos or Benalmádena.",
+ "items": [
+  {
+   "title": "POT de la Costa del Sol Occidental published in BOJA, in force 4 December",
+   "tag": "Watch",
+   "towns": [
+    "Fuengirola",
+    "Mijas",
+    "Marbella",
+    "Estepona",
+    "Benahavís"
+   ],
+   "text": [
+    "Decreto 545/2026 of 25 November appears in BOJA no. 234 today. It applies to all of Fuengirola, Mijas, Marbella, Estepona, Casares, Manilva, Ojén, Istán and Benahavís. Its directly applicable rules override existing municipal plans from tomorrow, town councils have four years to bring their plans into line, and a follow-up commission (Comisión de Seguimiento) is created.",
+    "The decree text itself does not list the 13 priority growth areas or give housing targets; those sit in the plan's annexes and maps, which are not yet available in readable form. Earlier press coverage (background) named Las Lagunas as a site for supramunicipal facilities and listed new AP-7 accesses at La Cala de Mijas and Las Lagunas, a Cercanías extension from Fuengirola and a free AP-7 for residents. The Cercanías and the toll change both depend on the central government."
+   ],
+   "why": "Buyers in La Cala and Las Lagunas can be told the AP-7 accesses are in an officially published plan, which is not the same as funded or scheduled. Before making any claim about a specific plot or development in Fuengirola or Mijas, ask the developer or a planning lawyer whether the POT's direct rules affect it.",
+   "sources": [
+    [
+     "BOJA, Decreto 545/2026",
+     "https://www.juntadeandalucia.es/boja/2026/234/55.html"
+    ],
+    [
+     "Full BOJA PDF",
+     "https://www.juntadeandalucia.es/boja/2026/234/BOJA26-234-00204-15839-01_00347066.pdf"
+    ],
+    [
+     "Background: El Español Málaga, 25 Nov",
+     "https://www.elespanol.com/malaga/20261125/junta-aprueba-plan-marcara-futuro-costa-sol-occidental-dibuja-cercanias-estepona/1003744471883_0.html"
+    ]
+   ]
+  },
+  {
+   "title": "After the election, estate agents' federation asks the incoming government for a stable housing policy",
+   "tag": "Watch",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "The Federación Nacional de Asociaciones Inmobiliarias (FAI) asked the next government and the parties in parliament today to stop treating housing as a political battleground and to give the market a stable roadmap. The PP, led by Alberto Núñez Feijóo, won the 29 November general election; the investiture has not yet taken place.",
+    "Background: idealista reported on 1 December that the incoming government's first-100-days agenda includes a new land and housing law, a law against illegal occupation and a reform of the Ley de Propiedad Horizontal, and that a majority in Congress favours repealing the current housing law."
+   ],
+   "why": "Buyers will ask whether the proposed restrictions on non-EU buyers are still coming and whether the RDL 29/2026 rules (2% rent-update cap, 10% IVA on short lets) will stay. For now all of these remain in force or under discussion until a new government acts, so avoid predicting the outcome.",
+   "sources": [
+    [
+     "idealista/news, 3 Dec",
+     "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/03/927091-las-inmobiliarias-piden-al-nuevo-gobierno-que-la-vivienda-deje-de-ser-terreno-de"
+    ]
+   ]
+  },
+  {
+   "title": "Torremolinos 2027 budget includes first-home help and protected housing",
+   "tag": "Mixed",
+   "towns": [
+    "Torremolinos"
+   ],
+   "text": [
+    "The draft budget presented on 2 December includes €100,000 to help families buy their first main home, up to €2,000 per family, and the Plan Vivir Torremolinos: 194 protected homes for sale at capped prices, 149 of them on two Grupo Inmobiliario Ferrocarril plots. The council is studying municipal plots for more than 400 affordable rental homes.",
+    "The household waste charge (tasa de basura) falls by 12.5% from 1 January. The budget does not mention changes to IBI, plusvalía or ICIO."
+   ],
+   "why": "The grant is small and only covers a main home, so it matters to local buyers rather than foreign ones. The protected-housing schemes serve a different buyer from our new developments.",
+   "sources": [
+    [
+     "Revista Lugar de Encuentro, 2 Dec",
+     "https://revistalugardeencuentro.com/2026/12/02/torremolinos-presenta-los-presupuestos-de-2027-con-menos-presion-fiscal-ingresos-record-y-mejoras-en-la-limpieza-y-el-mantenimiento-de-la-ciudad/"
+    ]
+   ]
+  },
+  {
+   "title": "Prime market: sales over €1m in Marbella, Benahavís and Estepona total €13.5bn since 2020",
+   "tag": "Watch",
+   "towns": [
+    "Marbella",
+    "Benahavís",
+    "Estepona"
+   ],
+   "text": [
+    "A Drumelia Real Estate study using Colegio de Registradores data, with foreign-buyer shares from notarial figures, counts 5,738 sales above €1m since 2020, worth about €13.5bn. Foreign buyers made up 64.1% of these sales in 2025, and recorded prices east of Marbella rose 43.5% between 2022 and 2025.",
+    "The firm expects a quiet market until well into 2027 and stronger activity from 2028."
+   ],
+   "why": "This covers only the top end of the market, west of our area. Useful context on foreign demand, but not a basis for Fuengirola or Mijas prices.",
+   "sources": [
+    [
+     "El Debate, 3 Dec",
+     "https://www.eldebate.com/espana/andalucia/malaga/20261203/viviendas-lujo-alza-malaga-mueven-13500-millones-cinco-anos-villas-10-kilos_487600.html"
+    ]
+   ]
+  }
  ],
- "quiet":"No new court rulings, Euribor moves, Junta tax changes or buyer-market news from abroad in the last 24 hours.",
- "next":[["4 Dec","The POT takes effect. A map of the 13 priority areas should follow from the Junta or the press."],["4–8 Dec","Constitución and Inmaculada long weekend. Hotels expect about 60% occupancy (AEHCOS); expect slower replies from developers and notaries."],["Pending","Investiture debate in Congress."],["1 Jan 2027","Torremolinos waste-charge cut starts."],["28 Jul 2027","Deadline for small agencies to name a SEPBLAC representative (RD 813/2026)."]]
+ "quiet": "No new court rulings, Euribor moves, Junta tax changes or buyer-market news from abroad in the last 24 hours.",
+ "next": [
+  [
+   "4 Dec",
+   "The POT takes effect. A map of the 13 priority areas should follow from the Junta or the press."
+  ],
+  [
+   "4–8 Dec",
+   "Constitución and Inmaculada long weekend. Hotels expect about 60% occupancy (AEHCOS); expect slower replies from developers and notaries."
+  ],
+  [
+   "Pending",
+   "Investiture debate in Congress."
+  ],
+  [
+   "1 Jan 2027",
+   "Torremolinos waste-charge cut starts."
+  ],
+  [
+   "28 Jul 2027",
+   "Deadline for small agencies to name a SEPBLAC representative (RD 813/2026)."
+  ]
+ ]
 }
 </script>
 <script>
 {
-const B=JSON.parse(document.getElementById('brief').textContent);
+const TODAY=JSON.parse(document.getElementById('brief').textContent);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//.test(u)?esc(u):'#';
-document.getElementById('date').textContent=B.date;
-document.getElementById('lead').textContent=B.lead;
+const towns=['Estepona','Benahavís','Marbella','Mijas','Fuengirola','Benalmádena','Torremolinos','Málaga'];
+const ours=new Set(['Mijas','Fuengirola','Benalmádena','Torremolinos']);
+const svg=document.getElementById('coast');
+let hits={};
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const L=24,R=W-24,y=H*0.48;const step=(R-L)/(towns.length-1);const narrow=W<520;
+let p=`M0 ${y+18} C ${W*.25} ${y+4}, ${W*.5} ${y+30}, ${W*.75} ${y+12} S ${W} ${y+22}, ${W} ${y+22} L ${W} ${H} L 0 ${H} Z`;
+let s=`<path d="${p}" fill="rgba(255,255,255,.10)"/>`;
+const a=L+step*3-step/2,b=L+step*6+step/2;
+s+=`<rect x="${a}" y="${y-30}" width="${b-a}" height="60" rx="8" fill="rgba(255,255,255,.12)"/>`;
+towns.forEach((t,i)=>{const x=L+step*i,n=hits[t]||0,r=n?6+n*3:4;const lbl=narrow?t.slice(0,4)+(t.length>4?'.':''):t;
+s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${n?'#ffb38f':'rgba(255,255,255,.45)'}" stroke="#0b5d7a" stroke-width="2"/>`;
+s+=`<text x="${x}" y="${i%2?y+42:y-22}" text-anchor="middle" font-size="${narrow?12:13}" font-weight="${ours.has(t)?600:400}" fill="#fff" opacity="${ours.has(t)?1:.75}">${esc(lbl)}</text>`;});
+svg.innerHTML=s;};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+function render(B){
+document.getElementById('date').textContent=B.date||'';
+document.getElementById('lead').textContent=B.lead||'';
 document.getElementById('quiet').textContent=B.quiet||'';
 const items=B.items||[];
 document.getElementById('items').innerHTML=items.length?items.map((it,i)=>`<article class="item${i===0?' lead1':''}"><div class="num">${i+1}</div><div>
@@ -125,22 +250,31 @@ ${(it.text||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
 document.getElementById('next').innerHTML=(B.next||[]).map(n=>`<li><span class="d">${esc(n[0])}</span><span>${esc(n[1])}</span></li>`).join('');
 const counts={};items.forEach(it=>counts[it.tag]=(counts[it.tag]||0)+1);
 document.getElementById('tally').innerHTML=`<span class="chip">${items.length} item${items.length===1?'':'s'}</span>`+['Positive','Negative','Mixed','Watch'].filter(t=>counts[t]).map(t=>`<span class="chip">${counts[t]} ${t}</span>`).join('');
-const towns=['Estepona','Benahavís','Marbella','Mijas','Fuengirola','Benalmádena','Torremolinos','Málaga'];
-const ours=new Set(['Mijas','Fuengirola','Benalmádena','Torremolinos']);
-const hits={};items.forEach(it=>(it.towns||[]).forEach(t=>hits[t]=(hits[t]||0)+1));
+hits={};items.forEach(it=>(it.towns||[]).forEach(t=>hits[t]=(hits[t]||0)+1));
 const spain=hits.Spain||0;
 document.getElementById('coastNote').textContent=`Our area is highlighted. Dots grow with the number of items that touch each town${spain?`; ${spain} item${spain===1?' is':'s are'} Spain-wide`:''}.`;
-const svg=document.getElementById('coast');
-const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const L=24,R=W-24,y=H*0.48;const step=(R-L)/(towns.length-1);const narrow=W<520;
-let p=`M0 ${y+18} C ${W*.25} ${y+4}, ${W*.5} ${y+30}, ${W*.75} ${y+12} S ${W} ${y+22}, ${W} ${y+22} L ${W} ${H} L 0 ${H} Z`;
-let s=`<path d="${p}" fill="rgba(255,255,255,.10)"/>`;
-const a=L+step*3-step/2,b=L+step*6+step/2;
-s+=`<rect x="${a}" y="${y-30}" width="${b-a}" height="60" rx="8" fill="rgba(255,255,255,.12)"/>`;
-towns.forEach((t,i)=>{const x=L+step*i,n=hits[t]||0,r=n?6+n*3:4;const lbl=narrow?t.slice(0,4)+(t.length>4?'.':''):t;
-s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${n?'#ffb38f':'rgba(255,255,255,.45)'}" stroke="#0b5d7a" stroke-width="2"/>`;
-s+=`<text x="${x}" y="${i%2?y+42:y-22}" text-anchor="middle" font-size="${narrow?12:13}" font-weight="${ours.has(t)?600:400}" fill="#fff" opacity="${ours.has(t)?1:.75}">${esc(lbl)}</text>`;});
-svg.innerHTML=s;};
-const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+draw();
+const v=document.getElementById('viewing');
+if(B.iso&&B.iso!==TODAY.iso){v.innerHTML=`You are reading the brief from ${esc(B.date)}. <a href="#">Back to today</a>`;v.hidden=false;}else{v.hidden=true;}
+document.querySelectorAll('#pastList li').forEach(li=>li.classList.toggle('on',li.dataset.iso===(B.iso||'')));
+}
+
+let list=[];
+function drawList(){
+const el=document.getElementById('pastList');
+if(!list.length){el.innerHTML='<li class="bg">Past briefs will appear here from tomorrow.</li>';return;}
+el.innerHTML=list.map(e=>`<li data-iso="${esc(e.iso)}"><a href="#${esc(e.iso)}"><span class="d">${esc(e.date.replace(/ \d{4}$/,''))}</span><span class="l">${esc(e.lead)}</span></a></li>`).join('');
+}
+async function route(){
+const h=location.hash.slice(1);
+if(/^\d{4}-\d{2}-\d{2}$/.test(h)&&h!==TODAY.iso){
+try{const r=await fetch(`archive/${h}.json`,{cache:'no-cache'});if(!r.ok)throw 0;render(await r.json());window.scrollTo(0,0);}
+catch(e){render(TODAY);const v=document.getElementById('viewing');v.textContent='That brief could not be found. Showing today.';v.hidden=false;}
+}else{render(TODAY);if(h==='')window.scrollTo(0,0);}
+}
+window.addEventListener('hashchange',route);
+render(TODAY);
+fetch('archive/list.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(l=>{list=Array.isArray(l)?l:[];drawList();route();}).catch(()=>{drawList();route();});
 }
 </script>
 
