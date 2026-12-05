@@ -1,0 +1,84 @@
+{
+ "iso": "2026-12-05",
+ "date": "Saturday 5 December 2026",
+ "lead": "Registered home sales in Spain fell 22.7% year on year in October and mortgages 19.8%, the sharpest drop in the Registradores data this year, while Tinsa shows prices still rising 13%.",
+ "items": [
+  {
+   "title": "Registradores: October home sales down 22.7%, mortgages down 19.8%",
+   "tag": "Negative",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "The Colegio de Registradores' provisional October figures, released on 3 December and reported on 4 December, show about 52,200 registered home sales (-22.7% year on year) and about 41,500 home mortgages (-19.8%). Sales fell in every region.",
+    "The figures count operations registered in the month, not contracts signed then. In the third quarter, home sales were already down 5.9% year on year, the third quarterly fall in a row. No Andalucía or Málaga breakdown has been published yet."
+   ],
+   "why": "Fewer transactions and fewer mortgages mean buyers who need finance are taking longer. Ask buyers early whether they need a Spanish mortgage, and line up a mortgage broker before a reservation rather than after.",
+   "sources": [
+    [
+     "Capital, 4 Dec",
+     "https://capital.es/economia/las-compraventas-de-vivienda-caen-un-22-7-y-las-hipotecas-un-19-8-en-octubre-de-2026/240753/"
+    ],
+    [
+     "euribor.com.es, 4 Dec",
+     "https://www.euribor.com.es/2026/12/04/las-hipotecas-se-hunden-un-198-y-las-compraventas-un-227/"
+    ]
+   ]
+  },
+  {
+   "title": "Tinsa: prices up 13% in November, slowest rise since August 2025; Mediterranean coast leads at 15.7%",
+   "tag": "Mixed",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "Tinsa's valuation index shows Spanish house prices up 13% year on year in November, the lowest rate since August 2025, and 0.9% on the month. Prices are up 14.6% so far this year.",
+    "The Mediterranean coast had the strongest annual rise, at 15.7%. Tinsa says sales are still contracting. Nominal prices are 4.4% above the 2007 peak but 30.6% below it in real terms."
+   ],
+   "why": "Prices are still rising on the coast, which supports off-plan pricing, but the slowdown together with falling sales gives buyers more room to negotiate. Expect more questions about price discounts and payment schedules.",
+   "sources": [
+    [
+     "Infobae / EFE, 4 Dec",
+     "https://www.infobae.com/espana/agencias/2026/12/04/el-precio-de-la-vivienda-sube-un-13-en-noviembre-el-nivel-mas-bajo-desde-agosto-de-2025/"
+    ]
+   ]
+  },
+  {
+   "title": "Málaga economists ask for serviced land and faster building licences",
+   "tag": "Watch",
+   "towns": [
+    "Málaga"
+   ],
+   "text": [
+    "The Colegio de Economistas de Málaga sent the authorities ten requests based on its November barometer. It puts free-market housing in Málaga province at €3,083.5/m² in Q2 2026 (+13.85% year on year) and says sales fell 6.66% in January to August, with 4,251 homes completed in the first half.",
+    "It asks for serviced land, faster licensing, stable rules for affordable rental and legal certainty, and it notes that Málaga airport handled 22.13 million passengers from January to September (+6.65%)."
+   ],
+   "why": "These provincial figures are useful when buyers ask why new-build prices keep rising: supply is short and licences are slow. Strong airport traffic supports demand from abroad.",
+   "sources": [
+    [
+     "Al Sol de la Costa, 4 Dec",
+     "https://alsoldelacosta.com/el-colegio-de-economistas-de-malaga-envia-una-carta-a-los-reyes-magos-con-10-peticiones-a-las-administraciones/"
+    ]
+   ]
+  }
+ ],
+ "quiet": "No new BOJA, BOE or court items affecting our area in the last 24 hours. The map and housing figures of the POT's 13 priority growth areas are still not available in readable form.",
+ "next": [
+  [
+   "5–8 Dec",
+   "Constitución and Inmaculada long weekend; slower replies from developers, notaries and town halls."
+  ],
+  [
+   "Pending",
+   "Map of the POT's 13 priority growth areas."
+  ],
+  [
+   "Pending",
+   "Investiture debate in Congress."
+  ],
+  [
+   "28 Jul 2027",
+   "Deadline for small agencies to name a SEPBLAC representative (RD 813/2026)."
+  ]
+ ]
+}
