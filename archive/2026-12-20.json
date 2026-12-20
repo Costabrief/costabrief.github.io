@@ -1,0 +1,70 @@
+{
+ "iso": "2026-12-20",
+ "date": "Sunday 20 December 2026",
+ "lead": "Quiet Sunday with no new local housing news since Saturday morning; two late-week background items on mortgage costs and Mijas prices.",
+ "items": [
+  {
+   "title": "Euribor closes the week at 3.348% after the ECB hike (background, 18 Dec)",
+   "tag": "Negative",
+   "towns": [
+    "All"
+   ],
+   "text": [
+    "The 12-month Euribor rose to 3.348% on Friday, its fourth consecutive rise and the highest since 4 December, following the ECB rate increase.",
+    "The provisional December average stands at 3.318%, against 2.267% a year earlier. On a 150,000 euro, 25-year loan at Euribor plus 1%, an annual revision now adds about 86 euros a month."
+   ],
+   "why": "Buyers financing with variable mortgages face higher monthly payments; worth running updated affordability figures before viewings.",
+   "sources": [
+    [
+     "Euribor.com.es",
+     "https://www.euribor.com.es/2026/12/18/euribor-semana-subida/"
+    ],
+    [
+     "Merca2",
+     "https://www.merca2.es/2026/12/18/euribor-hoy-cuarta-subida-hipotecas-enero-2582152/"
+    ]
+   ]
+  },
+  {
+   "title": "Mijas among the priciest places to buy with a lottery jackpot (background, 18 Dec)",
+   "tag": "Mixed",
+   "towns": [
+    "Mijas"
+   ],
+   "text": [
+    "Ahead of Tuesday's Christmas lottery draw, a comparison of listing prices puts Mijas at an average 4,498 euros per m², meaning the net first prize of about 298,000 euros after tax and costs buys roughly 66 m².",
+    "Marbella (5,966 euros per m², about 50 m²) and Málaga city (5,556 euros per m², about 54 m²) rank higher; the figures are listing averages from Spainhouses.net as of 12 December, not sale prices."
+   ],
+   "why": "A handy talking point on how Mijas sits below Marbella and Málaga city per m², while noting these are asking prices.",
+   "sources": [
+    [
+     "Diario Albacete",
+     "https://diarioalbacete.com/la-costa-del-sol-concentra-los-precios-mas-altos-para-comprar-vivienda-con-el-gordo-de-navidad"
+    ]
+   ]
+  }
+ ],
+ "quiet": "No new Costa del Sol, Junta, court or national housing decisions were published between Saturday morning and Sunday morning.",
+ "next": [
+  [
+   "22 Dec",
+   "Christmas lottery draw"
+  ],
+  [
+   "23 Dec",
+   "New ECB rates take effect"
+  ],
+  [
+   "Pending",
+   "POT Costa del Sol Occidental growth-area map not yet available"
+  ],
+  [
+   "Pending",
+   "Investiture debate"
+  ],
+  [
+   "28 Jul 2027",
+   "SEPBLAC representative deadline (RD 813/2026)"
+  ]
+ ]
+}
