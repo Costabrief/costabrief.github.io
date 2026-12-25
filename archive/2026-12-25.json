@@ -1,0 +1,44 @@
+{
+ "iso": "2026-12-25",
+ "date": "Friday 25 December 2026",
+ "lead": "Quiet Christmas Day with no new housing decisions; Euribor back up to 3.368%.",
+ "items": [
+  {
+   "title": "Euribor rises again to 3.368%",
+   "tag": "Negative",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "The 12-month Euribor rose 16 thousandths on 23 December to 3.368%, reversing the previous day's dip, on the day new ECB rates took effect.",
+    "The provisional December average stands at 3.328%, about a point above December 2025."
+   ],
+   "why": "January mortgage offers will price off this higher level; buyers financing a purchase should compare fixed and mixed offers.",
+   "sources": [
+    [
+     "Euribor.com.es",
+     "https://www.euribor.com.es/2026/12/23/el-euribor-23-diciembre/"
+    ]
+   ]
+  }
+ ],
+ "quiet": "No new Costa del Sol, Junta de Andalucía, court or national housing decisions were published over Christmas Eve.",
+ "next": [
+  [
+   "7 Jan",
+   "Reported deadline for the Junta's appeal against RDL 29/2026"
+  ],
+  [
+   "Pending",
+   "POT Costa del Sol Occidental growth-area map not yet available"
+  ],
+  [
+   "Pending",
+   "Investiture debate"
+  ],
+  [
+   "28 Jul 2027",
+   "SEPBLAC representative deadline (RD 813/2026)"
+  ]
+ ]
+}
