@@ -1,0 +1,62 @@
+{
+ "iso": "2027-01-01",
+ "date": "Friday 1 January 2027",
+ "lead": "December's Euribor average closes at about 3.335%, setting the January review for variable mortgages; new IRPF imputed-income tranches on unrented homes apply from today (background).",
+ "items": [
+  {
+   "title": "Euribor December average closes at about 3.335%",
+   "tag": "Negative",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "The 12-month Euribor ended 2026 at 3.338% on 31 December, leaving the December average at 3.335% across all 22 sessions, up from 3.314% in November and about a point above the 2.267% of a year earlier.",
+    "Variable mortgages reviewed on the December figure will see annual payments rise by roughly one percentage point on the rate. The official monthly figure is published by the Banco de España."
+   ],
+   "why": "Buyers comparing finance options in January face higher variable-rate payments; fixed and mixed offers are worth setting side by side.",
+   "sources": [
+    [
+     "Euribor.com.es",
+     "https://www.euribor.com.es/euribor-12-meses/"
+    ]
+   ]
+  },
+  {
+   "title": "New IRPF imputed-income tranches on unrented homes apply from 2027 (background, RDL 29/2026)",
+   "tag": "Watch",
+   "towns": [
+    "Spain"
+   ],
+   "text": [
+    "Under RDL 29/2026, from 1 January 2027 imputed income on unrented homes other than the main residence is calculated in four tranches of cadastral value: 1.1% up to 100,000 euros, 1.5% to 500,000 euros, 2% to 1 million and 3% above. A second home with a 150,000 euro cadastral value would impute 1,850 euros.",
+    "It applies to owners taxed under IRPF; homes that are rented out or used for an economic activity are excluded. The measure is part of the decree the Junta has decided to challenge before the Constitutional Court."
+   ],
+   "why": "Resident buyers of second homes should factor in the higher imputed income; effects for non-resident owners taxed under IRNR should be confirmed with a gestor.",
+   "sources": [
+    [
+     "Qué!",
+     "https://www.que.es/2026/10/28/impuesto-viviendas-vacias-2027/"
+    ]
+   ]
+  }
+ ],
+ "quiet": "No new Costa del Sol council, Junta de Andalucía or court decisions were published over New Year's Eve.",
+ "next": [
+  [
+   "7 Jan",
+   "Reported deadline for the Junta's appeal against RDL 29/2026"
+  ],
+  [
+   "Pending",
+   "POT Costa del Sol Occidental growth-area map not yet available"
+  ],
+  [
+   "Pending",
+   "Investiture debate"
+  ],
+  [
+   "28 Jul 2027",
+   "SEPBLAC representative deadline (RD 813/2026)"
+  ]
+ ]
+}
